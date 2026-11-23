@@ -1,0 +1,5 @@
+Sabse pehle, I thought ki student records ko ek Python dictionary mein store karungi jahan Roll Number key hoga aur Student Name value hoga, and then create a menu to manage them.
+Maine display_menu() aur main() functions banaye, along with a while loop, if-elif-else statements, aur .items() method ka use karke records ko add, display, aur search karne ke operations implement kiye.
+While writing the code, I noticed a crucial execution detail because defining main() alone does not run the program until main() is explicitly called at the bottom of the script.
+Ek challenging issue was handling duplicate roll numbers aur empty records, kyunki agar same roll number dobara enter kiya jaye toh dictionary purane student ka naam silently overwrite kar deti hai, aur empty dictionary display karne se pehle if not students: check lagana zaroori tha. I also realized ki user input mein extra spaces ya inconsistent formatting search operation ko fail kar sakti hai.
+Finally, I tested different scenarios and understood that proper key validation, checking for empty collections, and structuring code inside functions are important for making a record-management system reliable.

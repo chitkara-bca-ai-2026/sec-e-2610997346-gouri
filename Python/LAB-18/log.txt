@@ -1,0 +1,5 @@
+Firstly, I thought ki mathematical concepts jaise factorial aur Fibonacci series ko recursion ke through implement karungi, and then create an interactive menu-driven learning tool.
+Maine factorial(n) aur fibonacci(n) recursive functions banaye with proper base cases, along with a while loop, if-elif-else statements, aur list comprehension ka use karke series generate karne ka logic likha.
+While writing the code, I faced an input-conversion error because int(input()) raises a ValueError when the user enters non-numeric text or decimal values, which can unexpectedly crash the program.
+Ek challenging issue was handling negative numbers aur recursion depth limits, kyunki agar base cases (n == 0 ya n == 1) properly define na kiye jayein toh RecursionError aa sakta hai, aur large numbers ke liye recursive Fibonacci slow ho jata hai. I also realized ki main() function ko end mein call karna zaroori hai taaki program execute ho sake.
+Finally, I tested different inputs and understood that defining clear base cases, validating negative numbers, and handling input errors are important for making recursive programs reliable and efficient.

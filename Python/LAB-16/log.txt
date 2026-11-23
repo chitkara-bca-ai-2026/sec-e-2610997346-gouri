@@ -1,0 +1,5 @@
+Sabse pehle, I thought ki calculator ke har mathematical operation ko alag-alag functions mein divide karungi and then create a continuous menu to run them.
+Maine math module import kiya along with user-defined functions (add, subtract, multiply, divide, power, square_root), aur ek while loop aur if-elif-else statements ka use karke menu flow control kiya.
+While writing the code, I faced an input-conversion error because float(input()) raises a ValueError when the user enters alphabets or symbols instead of numbers, which can unexpectedly crash the program.
+Ek challenging issue was handling mathematical edge cases, jaise division by zero (b == 0) aur negative numbers ka square root (a < 0), kyunki Python in cases mein ZeroDivisionError ya ValueError throw karta hai. I also realized ki square root ko sirf ek input chahiye jabki baaki operations ko do inputs chahiye, so I had to structure the conditions separately.
+Finally, I tested different scenarios and understood that proper edge-case handling, modular functions, and input validation are important for making a calculator program accurate and crash-free.
