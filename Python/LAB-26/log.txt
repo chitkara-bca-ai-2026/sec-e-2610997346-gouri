@@ -1,0 +1,11 @@
+Is practical ka main purpose NumPy ki help se ek basic image-processing program develop karna tha, jisme image ko 4×4 pixel grid ke form mein represent karke different operations perform kiye ja sakein. Maine program ko is tarah design kiya ki pixel values ko access karna, particular region crop karna aur brightness adjust karna easily possible ho.
+
+Program ki starting mein maine NumPy module import kiya aur `np.arange()` ka use karke 16 pixel brightness values generate ki. Uske baad `reshape(4, 4)` ki help se un values ko 4×4 matrix mein arrange kiya. Matrix ki properties check karne ke liye `.shape` aur `.ndim` attributes ka use kiya.
+
+Implementation ke during maine pixel indexing aur slicing par kaam kiya. Specific pixel ki value access karne ke liye row aur column indexing use ki, jabki complete column extract karne ke liye slicing ka use kiya. User se row aur column positions input lekar valid index check karna bhi implement kiya, taaki incorrect positions ki wajah se errors na aayein.
+
+Ek important part image cropping aur brightness adjustment ka tha. Maine original matrix ke top-left corner se 2×2 region extract karne ke liye slicing aur `.copy()` ka use kiya. Cropped region ki brightness increase karne ke liye user se ek value input li aur NumPy arithmetic ke through us value ko har pixel mein add kiya. Is process se mujhe samajh aaya ki `.copy()` use karne se original image ko modify kiye bina uske selected region par changes perform kiye ja sakte hain.
+
+Program ke final section mein maine matrix par reshaping, transposing aur flattening operations perform kiye. `reshape(2, 8)` se matrix ka arrangement change kiya, `.T` se rows aur columns interchange kiye aur `.flatten()` ki help se 2D matrix ko ek single 1D array mein convert kiya. Har operation ke baad resulting array ka output aur shape display kiya.
+
+Testing ke through maine verify kiya ki pixel indexing, column extraction, cropping aur brightness adjustment properly work kar rahe hain aur original pixel grid unchanged rehta hai. Is practical se mujhe NumPy ke 2D arrays, indexing, slicing, copying aur array transformation methods ki better understanding mili. Ye concepts basic image processing aur numerical data manipulation mein kaafi useful hain.

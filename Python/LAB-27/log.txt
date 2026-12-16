@@ -1,0 +1,11 @@
+Is practical ka main objective NumPy ka use karke numerical data ka analysis karna aur different statistical measures calculate karna tha. Maine program ko is tarah develop kiya ki user multiple numerical values enter kar sake aur un values ka sum, average, minimum, maximum aur data variation easily calculate ho sake.
+
+Program ki starting mein maine NumPy module import kiya aur user se input liya ki woh kitni values analyze karna chahta hai. Uske baad `for` loop aur `append()` function ka use karke saari values ek list mein store ki aur `np.array()` ki help se us list ko NumPy array mein convert kiya.
+
+Implementation ke next part mein maine NumPy ke statistical functions ka use kiya. `np.sum()` se total, `np.mean()` se average, `np.min()` se minimum aur `np.max()` se maximum value calculate ki. Numerical results ko properly display karne ke liye `round()` function ka use kiya, jisse values 2 decimal places tak show hone lagi.
+
+Is practical ka ek important part variance aur standard deviation calculate karna tha. Iske liye maine `np.var()` aur `np.std()` functions use kiye. Inki help se mujhe samajh aaya ki dataset ki values mean ke around kitni spread out hain. Standard deviation ke basis par `if-else` condition implement ki, jisme value 10 se kam hone par low variation aur otherwise high variation display hota hai.
+
+Program ke final section mein maine Boolean indexing ka use karke mean se strictly greater values filter ki. `data[data > mean]` expression ki help se bina kisi additional loop ke above-average values extract ki aur `.size` attribute se unki total count calculate ki.
+
+Finally, maine program ko different numerical inputs ke saath test kiya aur verify kiya ki statistical calculations, variation analysis aur above-mean filtering correctly work kar rahe hain. Is practical se mujhe NumPy ke statistical functions, variance, standard deviation, conditional statements aur Boolean indexing ki better understanding mili. Maine ye bhi learn kiya ki NumPy ki built-in functions ka use karke numerical data ka analysis efficiently aur kam code mein perform kiya ja sakta hai.
